@@ -40,7 +40,7 @@ app.get('/api/students/inactive', (req, res) => {
 
 app.get('/api/students/count', (req, res) => {
     const count = students.length;
-    res.json({ count });
+    res.json(count);
 });
 
 app.listen(3000, () => {
