@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Select what you wanna fetch like inactive, active student or total student -->
+    <div class="filter">
+        <label for="studentFilter">Filter Students:</label>
+        <select id="studentFilter">
+            <option value="">All Students</option>
+            <option value="active">Active Students</option>
+            <option value="inactive">Inactive Students</option>
+            <option value="count">Counts</option>
+        </select>
+    </div>
+    <button id="fetch_Btn" class="fetch_btn">Fetch Students</button>
+    <div id="students_data"></div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
